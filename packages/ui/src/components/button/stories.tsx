@@ -14,7 +14,7 @@ const meta: Meta<typeof Button> = {
   argTypes: {
     variant: {
       control: "select",
-      options: ["solid", "soft", "outline", "ghost", "danger"],
+      options: ["solid", "accent", "soft", "outline", "ghost", "danger"],
     },
     size: {
       control: "select",
@@ -28,6 +28,7 @@ export default meta;
 type Story = StoryObj<typeof Button>;
 
 export const Solid: Story = { args: { variant: "solid" } };
+export const Accent: Story = { args: { variant: "accent" } };
 export const Soft: Story = { args: { variant: "soft" } };
 export const Outline: Story = { args: { variant: "outline" } };
 export const Ghost: Story = { args: { variant: "ghost" } };

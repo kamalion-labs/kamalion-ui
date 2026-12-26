@@ -128,7 +128,7 @@ Kamalion UI uses flat surfaces at rest with subtle 1px borders, elevating surfac
 
 ### Buttons
 - **Shape:** Full pill (`--button-radius` → `--radius-pill`). Capsule action controls are the theme's identity; see `styles/themes/default/AGENTS.md`. Field controls are deliberately *not* pills — see below.
-- **Variants:** Solid, Soft, Outline, Ghost, Danger.
+- **Variants:** Solid, Accent, Soft, Outline, Ghost, Danger. **Accent** is the screen's main action, one per region (`--button-accent-*`). In the default theme it looks like Solid; a theme whose Solid is neutral gives Accent the brand colour.
 - **Sizes:** `sm` 32px · `md` 40px · `lg` 48px — the same ramp as Input, so a button and a field align on one row.
 - **Transitions:** Smooth color and transform feedback (`active:scale-[0.98]`).
 - **Focus:** the shared `focus-ring` utility.

@@ -7,6 +7,13 @@
   --button-solid-bg-active: var(--color-accent-active);
   --button-solid-fg: var(--color-accent-foreground);
 
+  /* accent: the same as solid here, where solid already is the brand colour */
+  --button-accent-bg: var(--color-accent);
+  --button-accent-bg-hover: var(--color-accent-hover);
+  --button-accent-bg-active: var(--color-accent-active);
+  --button-accent-fg: var(--color-accent-foreground);
+  --button-accent-weight: var(--font-weight-medium);
+
   /* soft */
   --button-soft-bg: var(--color-accent-soft);
   --button-soft-bg-hover: color-mix(in srgb, var(--color-accent) 30%, transparent);

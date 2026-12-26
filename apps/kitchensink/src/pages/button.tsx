@@ -1,7 +1,7 @@
 import { Button } from "@kamalion/web-ui";
 import { Plus } from "lucide-react";
 
-const variants = ["solid", "soft", "outline", "ghost", "danger"] as const;
+const variants = ["solid", "accent", "soft", "outline", "ghost", "danger"] as const;
 const sizes = ["sm", "md", "lg"] as const;
 
 export function ButtonPage() {

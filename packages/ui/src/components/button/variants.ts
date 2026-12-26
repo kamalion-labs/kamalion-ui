@@ -6,8 +6,8 @@ export const buttonVariants = cva(
     "button",
     // Alignment
     "inline-flex items-center justify-center gap-2 whitespace-nowrap",
-    // Typography
-    "font-medium",
+    // Typography: the weight is in each variant (accent takes the theme's), because the class
+    // merger does not see `font-(--token)` as overriding `font-medium`.
     // Theme customization
     "rounded-(--button-radius)",
     // Animations
@@ -21,16 +21,20 @@ export const buttonVariants = cva(
     variants: {
       variant: {
         solid:
-          "bg-(--button-solid-bg) text-(--button-solid-fg) hover:bg-(--button-solid-bg-hover) active:bg-(--button-solid-bg-active)",
-        soft: "bg-(--button-soft-bg) text-(--button-soft-fg) hover:bg-(--button-soft-bg-hover)",
+          "font-medium bg-(--button-solid-bg) text-(--button-solid-fg) hover:bg-(--button-solid-bg-hover) active:bg-(--button-solid-bg-active)",
+        // The screen's main action, one per region. Its own tokens, so a theme can keep solid
+        // neutral and still give this one the brand colour.
+        accent:
+          "font-(--button-accent-weight) bg-(--button-accent-bg) text-(--button-accent-fg) hover:bg-(--button-accent-bg-hover) active:bg-(--button-accent-bg-active)",
+        soft: "font-medium bg-(--button-soft-bg) text-(--button-soft-fg) hover:bg-(--button-soft-bg-hover)",
         outline:
-          "border border-(--button-outline-border) text-(--button-outline-fg) hover:bg-(--button-outline-bg-hover)",
+          "font-medium border border-(--button-outline-border) text-(--button-outline-fg) hover:bg-(--button-outline-bg-hover)",
         ghost:
-          "text-(--button-ghost-fg) hover:bg-(--button-ghost-bg-hover)",
+          "font-medium text-(--button-ghost-fg) hover:bg-(--button-ghost-bg-hover)",
         danger:
-          "bg-(--button-danger-bg) text-(--button-danger-fg) hover:bg-(--button-danger-bg-hover)",
+          "font-medium bg-(--button-danger-bg) text-(--button-danger-fg) hover:bg-(--button-danger-bg-hover)",
         glass:
-          "border border-(--color-border) bg-(--color-surface-panel-muted)/70 text-(--color-foreground-muted) backdrop-blur-md hover:bg-(--color-surface-panel) hover:text-(--color-foreground) hover:border-(--color-border-hover) hover:shadow-(--shadow-floating)",
+          "font-medium border border-(--color-border) bg-(--color-surface-panel-muted)/70 text-(--color-foreground-muted) backdrop-blur-md hover:bg-(--color-surface-panel) hover:text-(--color-foreground) hover:border-(--color-border-hover) hover:shadow-(--shadow-floating)",
       },
       size: {
         sm: "h-8 px-3 text-xs",

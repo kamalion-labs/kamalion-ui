@@ -254,7 +254,7 @@ export function ModalProvider({ children }: { children?: ReactNode }) {
                 {options?.cancelLabel ?? "Cancel"}
               </Button>
               <Button
-                variant={options?.danger ? "danger" : "solid"}
+                variant={options?.danger ? "danger" : "accent"}
                 loading={loading}
                 onClick={handleConfirm}
               >

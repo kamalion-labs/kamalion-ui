@@ -5,5 +5,6 @@ url: http://localhost:5173
     link: http://localhost:5173/button
 - assertVisible: "Button"
 - assertVisible: "Solid"
+- assertVisible: "Accent"
 - tapOn:
     text: "New item"

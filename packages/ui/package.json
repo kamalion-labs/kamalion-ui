@@ -1,6 +1,6 @@
 {
   "name": "@kamalion/web-ui",
-  "version": "3.0.0-next.3",
+  "version": "3.0.0-next.4",
   "description": "React UI library for the Kamalion ecosystem (Tailwind CSS v4, source-distributed).",
   "license": "MIT",
   "repository": {
